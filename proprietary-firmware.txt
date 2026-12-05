@@ -1,7 +1,7 @@
 # Firmware from OS2.0.214.0.VOGEUXM
 dpm.img;AB
 gz.img;AB
-lk_fenrir.img:lk.img;AB|d3330b1f3fa139fbac2695555a94e5c90f4938ff
+lk_fenrir.img:lk.img;AB|16514efc845687c66167e1902cead32412c55f65
 mcupm.img;AB
 md1img.img;AB
 pi_img.img;AB
