@@ -147,8 +147,8 @@ PRODUCT_COPY_FILES += \
 
 # FM Radio
 PRODUCT_PACKAGES += \
-    FMTuner \
-    libmtkfmjni
+    FMRadio \
+    libfmjni
 
 # IMS
 $(call inherit-product, hardware/lineage/compat/frameworks/compat.mk)
