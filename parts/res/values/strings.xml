@@ -26,4 +26,20 @@
     <string name="overlay_permission_denied">Overlay permission denied</string>
     <string name="game_bar_tile_label">GameBar</string>
     <string name="game_bar_tile_description">Toggle the game overlay</string>
+
+    <!-- High Brightness Mode -->
+    <string name="hbm_title">High Brightness Mode</string>
+    <string name="hbm_summary">Boost display brightness in direct sunlight</string>
+    <string name="hbm_intro">Boost OLED panel brightness beyond normal maximum for better visibility in direct sunlight.</string>
+    <string name="hbm_enable_title">Use High Brightness Mode</string>
+    <string name="hbm_auto_category_title">Automatic HBM</string>
+    <string name="auto_hbm_title">Auto HBM</string>
+    <string name="auto_hbm_summary">Turn on automatically in bright sunlight using the light sensor</string>
+    <string name="hbm_threshold_title">Trigger at %1$,d lux</string>
+    <string name="hbm_threshold_summary">HBM activates above %1$,d lux and turns off below %2$,d lux</string>
+    <string name="hbm_footer">High Brightness Mode increases power consumption and display heat, and may accelerate OLED wear if left on continuously. HBM automatically turns off when the screen turns off.</string>
+    <string name="hbm_tile_label">HBM</string>
+    <string name="hbm_tile_on">On</string>
+    <string name="hbm_tile_off">Off</string>
+    <string name="hbm_tile_unavailable">Unavailable</string>
 </resources>

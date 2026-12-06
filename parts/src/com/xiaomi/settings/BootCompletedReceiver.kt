@@ -12,6 +12,7 @@ import android.content.Intent
 import android.os.UserHandle
 import android.util.Log
 import com.xiaomi.settings.battery.ChargingLimiterService
+import com.xiaomi.settings.display.HbmUtils
 
 /** Everything begins at boot. */
 class BootCompletedReceiver : BroadcastReceiver() {
@@ -35,5 +36,8 @@ class BootCompletedReceiver : BroadcastReceiver() {
     private fun onLockedBootCompleted(context: Context) {
         // Battery
         context.startServiceAsUser(Intent(context, ChargingLimiterService::class.java), UserHandle.CURRENT)
+
+        // Display
+        HbmUtils.updateAutoHbmService(context)
     }
 }

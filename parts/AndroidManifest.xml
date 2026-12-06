@@ -40,6 +40,40 @@
 
         <!-- Services -->
         <service android:name=".battery.ChargingLimiterService" />
+        <service
+            android:name=".display.AutoHbmService"
+            android:exported="false" />
+
+        <!-- High Brightness Mode -->
+        <activity
+            android:name=".display.HbmActivity"
+            android:label="@string/hbm_title"
+            android:exported="true">
+            <intent-filter android:priority="1">
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.display" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/hbm_summary" />
+        </activity>
+
+        <service
+            android:name=".display.HbmTileService"
+            android:label="@string/hbm_tile_label"
+            android:icon="@drawable/ic_hbm"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+                android:value="true" />
+        </service>
 
         <!-- Charging Limiter -->
         <activity
