@@ -27,8 +27,8 @@ class ChargingLimiterFragment : SettingsBasePreferenceFragment(),
 
         mLimitPref = findPreference<SliderPreference>(BatteryUtils.PREF_CHARGING_LIMIT)?.apply {
             onPreferenceChangeListener = this@ChargingLimiterFragment
-            updateSummary(value)
         }
+        mLimitPref?.let { updateSummary(it.value) }
 
         mMasterSwitch = findPreference<MainSwitchPreference>(BatteryUtils.PREF_CHARGING_LIMITER)?.apply {
             onPreferenceChangeListener = this@ChargingLimiterFragment
@@ -59,6 +59,7 @@ class ChargingLimiterFragment : SettingsBasePreferenceFragment(),
     }
 
     private fun updateSummary(value: Int) {
+        mLimitPref?.title = getString(R.string.charging_limit_title, value)
         mLimitPref?.summary = getString(R.string.charging_limit_summary, value)
     }
 

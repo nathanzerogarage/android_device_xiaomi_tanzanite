@@ -11,8 +11,12 @@
     <!-- Charging Limiter -->
     <string name="charging_limiter_title">Charging Limiter</string>
     <string name="charging_limiter_summary">Limit charging to extend battery lifespan</string>
-    <string name="charging_limit_title">Stop at Percentage</string>
-    <string name="charging_limit_summary">Current limit: %1$d%%</string>
+    <string name="charging_limiter_intro">Protect your battery\u2019s long-term health by stopping charging at a custom limit.</string>
+    <string name="charging_limiter_enable_title">Use Charging Limiter</string>
+    <string name="charging_limiter_category_title">Charging limit</string>
+    <string name="charging_limit_title">Stop at %1$d%%</string>
+    <string name="charging_limit_summary">Charging pauses once battery reaches %1$d%%</string>
+    <string name="charging_limiter_footer">Limiting maximum charge reduces lithium-ion battery wear and helps preserve long-term capacity. Battery percentage may fluctuate slightly around your selected limit while plugged in.</string>
 
     <!-- GameBar Overlay -->
     <string name="game_bar_title">GameBar</string>

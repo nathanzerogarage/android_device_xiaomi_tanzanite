@@ -2,14 +2,17 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="charging_limiter_intro"
+        android:title="@string/charging_limiter_intro" />
+
     <com.android.settingslib.widget.MainSwitchPreference
         android:key="charging_limiter"
-        android:title="Enable Charging Limiter"
+        android:title="@string/charging_limiter_enable_title"
         android:defaultValue="false" />
 
     <PreferenceCategory
-        android:title="Settings"
-        app:allowDividerAbove="true">
+        android:title="@string/charging_limiter_category_title">
 
         <com.android.settingslib.widget.SliderPreference
             android:key="charging_limit"
@@ -19,8 +22,14 @@
             app:min="10"
             app:showSeekBarValue="true"
             app:seekBarIncrement="5"
+            app:updatesContinuously="true"
             android:dependency="charging_limiter" />
 
     </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="charging_limiter_footer"
+        android:title="@string/charging_limiter_footer"
+        android:selectable="false" />
 
 </PreferenceScreen>
