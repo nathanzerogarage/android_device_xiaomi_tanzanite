@@ -1,6 +1,9 @@
 # Battery
 rw_dir_file(system_app, sysfs_power_supply)
 
+# Display
+rw_dir_file(system_app, vendor_displayfeature_sysfs)
+
 # Thermal
 rw_dir_file(system_app, sysfs_therm)
 
